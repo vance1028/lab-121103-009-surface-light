@@ -1,0 +1,12 @@
+profile,source_mode,start,end,lower_port,upper_port
+reference,lower,40,42,1.0,0.0
+reference,upper,42,44,0.0,1.0
+existing,both,0,60,1.0,1.0
+rapid,both,60,73,1.0,1.0
+rapid,lower-weighted,73,81,1.14,0.68
+rapid,both,81,95,1.0,1.0
+retain,both,60,73,1.0,1.0
+retain,upper-weighted,73,81,0.68,1.14
+retain,lower-weighted,81,89,1.14,0.68
+retain,both,89,95,1.0,1.0
+relocate,both,60,95,1.0,1.0

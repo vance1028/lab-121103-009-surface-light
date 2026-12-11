@@ -1,0 +1,7 @@
+scenario,trace,arrival,revision,channel,start,end,status
+normal,D10,57,1,both,48,56,valid
+boundary,D20,73,1,both,72,73,valid
+boundary,D21,77,1,upper,73,78,dark
+boundary,D22,78,1,lower,73,78,dark
+boundary,D22,78.5,1,lower,73,78,dark
+boundary,D23,80,1,both,78,80,valid

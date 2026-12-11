@@ -1,0 +1,10 @@
+policy,cohort,slot,start,end,position
+existing,first,A1,48,56,old
+rapid,second,B1,65,73,original-new
+rapid,second,B2,73,81,original-new
+rapid,second,B3,81,89,original-new
+retain,second,B1,65,73,original-new
+retain,second,B2,73,81,original-new
+retain,second,B3,81,89,original-new
+relocate,second,B1,72,80,alternative
+relocate,second,B2,80,88,alternative

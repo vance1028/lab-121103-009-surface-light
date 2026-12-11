@@ -1,0 +1,6 @@
+scenario,id,configuration,source_mode,x,y,start,end,raw_lower,raw_upper,dark_lower,dark_upper,qualifier,revision
+normal,M15,original,lower,.61,.30,40,42,13.11,13.59,0.10,0.28,interval,1
+normal,M16,original,upper,.82,.65,42,44,7.39,7.61,0.10,0.28,interval,1
+boundary,M27,original,lower,.82,.65,40,42,9.84,12.0,0.10,0.80,clipped,1
+boundary,M28,original,upper,.82,.65,42,44,0.0,0.0,0.10,0.28,missing,1
+boundary,M27,original,lower,.82,.65,40,42,9.84,12.0,0.10,0.30,clipped,2

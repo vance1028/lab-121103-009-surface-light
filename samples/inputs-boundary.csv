@@ -1,0 +1,6 @@
+kind,configuration,x,y,duration,arrival,lower,upper,qualifier
+wall_calibration,original,1,0.50,0,0,0.24,0.40,interval
+probe,original,0.82,0.65,0,40,0.072,0.32,clipped
+request,second,0.78,0.28,8,60,0.081,1,minimum
+request,second,0.78,0.28,8,61,0.081,1,minimum
+request,second,0.78,0.28,8,62,0.081,1,minimum

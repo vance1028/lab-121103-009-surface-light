@@ -1,0 +1,17 @@
+scenario,arrival,event,id,revision,start,end,position,required_dose
+normal,45,proof,M15,1,40,42,probe-lower,0
+normal,45,proof,M16,1,42,44,probe-upper,0
+normal,47,confirmed,A1,1,48,56,old,1.40
+normal,61,request,B2,1,73,81,original-new,0.645
+normal,62,request,U1,1,73,81,upper-return,1.37
+boundary,45,proof,M27,1,40,42,probe-lower,0
+boundary,47,confirmed,A1,1,48,56,old,1.40
+boundary,64,proof,M28,1,42,44,probe-upper,0
+boundary,71,request,B1,1,72,80,alternative,0.645
+boundary,72,start,B1,1,72,80,alternative,0.645
+boundary,74,request,B2,1,80,88,alternative,1.000
+boundary,75,proof,M27,2,40,42,probe-lower,0
+boundary,76,proof,M27,2,40,42,probe-lower,0
+boundary,78.5,request_retry,B1R,1,80,88,alternative,0.645
+boundary,79.5,select,slot-80,1,80,88,alternative,0
+boundary,80,start,B2,1,80,88,alternative,1.000
