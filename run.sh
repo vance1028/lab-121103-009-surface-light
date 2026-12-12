@@ -13,13 +13,20 @@ case "${1:-}" in
    "${CXX:-clang++-14}" -std=c++17 -O2 -Wall -Wextra fixture/input.cpp -o build/input
    build/input "samples/inputs-$mode.csv"
    ;;
+ bench)
+   "${CXX:-clang++-14}" -std=c++17 -O2 -Wall -Wextra fixture/bench.cpp -o build/bench
+   build/bench samples
+   ;;
  asan)
    "${CXX:-clang++-14}" -std=c++17 -g -O1 -fsanitize=address -fno-omit-frame-pointer -fno-pie -no-pie fixture/reference.cpp -o build/reference-asan
    "${CXX:-clang++-14}" -std=c++17 -g -O1 -fsanitize=address -fno-omit-frame-pointer -fno-pie -no-pie fixture/input.cpp -o build/input-asan
+   "${CXX:-clang++-14}" -std=c++17 -g -O1 -fsanitize=address -fno-omit-frame-pointer -fno-pie -no-pie fixture/bench.cpp -o build/bench-asan
    for kind in normal boundary; do
      ASAN_OPTIONS=detect_leaks=0:halt_on_error=1 build/reference-asan "samples/reference-$kind.csv"
      ASAN_OPTIONS=detect_leaks=0:halt_on_error=1 build/input-asan "samples/inputs-$kind.csv"
    done
+   ASAN_OPTIONS=detect_leaks=0:halt_on_error=1 build/bench-asan samples >/dev/null
+   echo 'asan: bench+fixtures clean'
    ;;
- *) echo 'sh run.sh reference normal|boundary | sh run.sh inputs normal|boundary | sh run.sh asan' >&2; exit 2;;
+ *) echo 'sh run.sh reference normal|boundary | sh run.sh inputs normal|boundary | sh run.sh bench | sh run.sh asan' >&2; exit 2;;
 esac
